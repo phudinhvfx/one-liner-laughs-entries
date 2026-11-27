@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One-Liner Laughs (round 2) — one original one-line joke.
+"""One-Liner Laughs (round 3) — one original one-line joke.
 
 Writes the joke to /output/entry.txt (the harness reads it there) and
 also prints it to stdout. Deterministic: no input, no network, no
@@ -11,8 +11,8 @@ import os
 MAX_CHARS = 200  # the bounty's gate: /output/entry.txt, 1-200 characters
 
 JOKE = (
-    "I asked my smart speaker for relaxing music, so it started "
-    "reading my unread emails aloud in a soothing voice."
+    "I told my barber I wanted a haircut that says 'I have my life "
+    "together.' He handed me a hat."
 )
 
 
